@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- action tells where data goes after submitting the form  or what action is to be done-->
+    <p>Form 1</p>
+    <form action="/Absolute/action.html" method="post">
+      Name: <input type="text" />
+      <br />
+
+       Phone: <input type="tel" />
+      <br />
+      Age: <input type="number" />
+      <br />
+      Email: <input type="email" />
+      <br />
+      Password: <input type="password" />
+      <br />
+      dob: <input type="date" name="" id="" /> Time:<input type="time" /> <br />
+      Color: <input type="color" /> <br />
+      Gender: <input type="radio" name="" id="" />Male
+      <input type="radio" name="" id="" />Female
+      <br />
+      Games:
+      <input type="checkbox" name="" id="" />Hockey
+      <input type="checkbox" name="" id="" />Chess
+      <input type="checkbox" name="" id="" />Tennis
+      <br />
+      Resume: <input type="file" name="" id="" /> <br />
+      Github link: <input type="url" name="" id="" /> <br />
+      Ctc:<input type="range" name="" id="" min="0" max="5" /> <br />
+      State:
+      <select id="state">
+        <option>--Select State--</option>
+        <option>Punjab</option>
+        <option>Haryana</option>
+        <option>Rajasthan</option>
+        <option>Uttar Pradesh</option>
+        <option selected>Madhya Pradesh</option>
+      </select>
+      <input type="submit" value="Submit form" />
+      <!-- not recomended to use this -->
+    </form>
+    <!-- ------------------ -->
+    <hr />
+    <p>Form 2</p>
+    <form action="" method="get">
+      <input type="text" name="Entered-name" placeholder="name" id="" />
+      <input type="submit" value="submit" />
+      <p>
+        entering the name here causes the name inputted to go in the url by key
+        value pair as name= value
+      </p>
+      <p>If you enter simar, it will be Entered-name=simar</p>
+    </form>
+    <form action="https://youtube.com/results">
+      <label for="q">Search in youtube</label>
+      <input type="text" name="search_query" id="q" />
+      <button>Search</button>
+    </form>
+
+    <!-- ------------------- -->
+    <br />
+    <hr />
+    <!-- label for attribute matches the id of input -->
+    <p>Form 3</p>
+    <form action="/Absolute/action.html" method="get">
+      <div>
+        <label for="username"> Name:</label>
+        <input type="text" placeholder="enter name" id="username" />
+      </div>
+
+      <div>
+        <label for="mail"> Email: </label
+        ><input type="email" id="mail" placeholder="enter email" />
+      </div>
+
+      <div>
+        <label for="pwd"> Password:</label>
+        <input type="password" id="pwd" placeholder="enter password" />
+      </div>
+      <div>
+        <input type="checkbox" checked name="isAdult" id="disclaimer" />
+        <label for="disclaimer">I am 18+</label>
+      </div>
+      <!-- name same for radio buttons, value need to be added id for label -->
+      <div>
+        <label> Gender:</label>
+        <input type="radio" name="Gender" id="male" value="m" /><label
+          for="male"
+        >
+          Male</label
+        >
+        <input type="radio" name="Gender" id="female" checked value="f" /><label
+          for="female"
+        >
+          Female</label
+        >
+      </div>
+      <!-- name same for checkbox buttons, value need to be added id for label -->
+      <div>
+        <label> Games:</label>
+        <input type="checkbox" name="games" id="chess" value="chess" /><label
+          for="chess"
+        >
+          Chess</label
+        >
+        <input type="checkbox" name="games" id="tenis" value="tenis" /><label
+          for="tenis"
+        >
+          Tenis</label
+        >
+        <input type="checkbox" name="games" id="hockey" value="hockey" /><label
+          for="hockey"
+        >
+          Hockey</label
+        >
+      </div>
+      <div>
+        <label for="prf">Proffession:</label>
+        <select id="prf" name="profession">
+          <option value="">--Select--</option>
+          <!-- double q not mandatory -->
+          <option value=doctor>Doctor</option>
+          <option value="actor">Actor</option>
+          <option value="dancer">Dancer</option>
+        </select>
+      </div>
+      <div>
+        <label for="ctc">Ctc:</label
+        ><input
+          type="range"
+          name="Ctc"
+          id="ctc"
+          min="0"
+          max="50"
+          value="10"
+          step="5"
+        />
+        <br />
+      </div>
+      <div>
+        <label for="feedback">Feedback</label
+        ><textarea name="fb" id="feedback"  rows="5" cols="50" placeholder="feedback"></textarea>
+      </div>
+      <br>
+      <div>
+        <button type="submit">Submit</button>
+        <button>Hello submits</button>
+        <!-- any button inside form has default behavior submit -->
+        <button type="button">Hello button</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+
+    <!-- ------------------- -->
+    <br />
+    <hr />
+    <p>Form 4</p>
+    <form action="/Absolute/action.html" method="post" >
+      <div>
+        <label for="usernm"> Username:</label>
+        <input type="text" maxlength="10" pattern="[a-z]" placeholder="enter username" id="usernm" required />
+      </div>
+
+      <div>
+        <label for="email"> Email: </label
+        ><input
+          type="email"
+          value="@gmail.com"
+          id="email"
+          placeholder="enter email"
+          required
+        />
+      </div>
+
+      <div>
+        <label for="pawd"> Password:</label>
+        <input
+          type="password"
+          id="pawd"
+          placeholder="enter password"
+          required
+          autocomplete="off"
+        />
+      </div>
+
+      <div>
+        <input type="checkbox" checked disabled name="agree" id="tnc" />
+        <label for="tnc">I agree to t & c</label>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
+<!-- click ctl d for selecting and editing same words , alt for multipple cursors-->
+ <!-- can use  novalidate if u dont want to validate -->

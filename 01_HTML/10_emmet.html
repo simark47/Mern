@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- multiplication div*2 -->
+    <div>hi</div>
+    <div>hi</div>
+
+    <!-- class ., id # = div.abc, #bcd -->
+    <div class="abc">abc</div>
+    <div id="bcd">bcd</div>
+
+    <!-- counting $ =ul>li.class-$*5{$} -->
+    <ul>
+      <li class="class-1">1</li>
+      <li class="class-2">2</li>
+      <li class="class-3">3</li>
+      <li class="class-4">4</li>
+      <li class="class-5">5</li>
+    </ul>
+
+    <!-- child ol>li*3{item$} -->
+    <ol>
+      <li>item1</li>
+      <li>item2</li>
+      <li>item3</li>
+    </ol>
+
+    <!-- siblings header+main+footer -->
+    <header></header>
+    <main></main>
+    <footer></footer>
+
+    <!-- climb up ^ = div>ul>li*5{$}^ol>li*2 -->
+    <!-- div>(ul>li*5{$})+ol>li*2-->
+    <div>
+      <ul>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+        <li>4</li>
+        <li>5</li>
+      </ul>
+      <ol>
+        <li></li>
+        <li></li>
+      </ol>
+    </div>
+    <!-- button[type="button"] -->
+    <button type="button"></button>
+    <!-- [dataselected=""] -->
+    <div dataselected=""></div>
+
+    <!-- [dataselected=""].active -->
+    <div dataselected="" class="active"></div>
+    <!-- form:post form method=post -->
+    <form action="" method="post"></form>
+    <!-- form:post>.group>input -->
+    <form action="" method="post">
+      <div class="group"><input type="text" /></div>
+    </form>
+    <!-- form:post>(.group>label+input:text)+.group>label+input:number-->
+    <form action="" method="post">
+      <div class="group">
+        <label for=""></label><input type="text" name="" id="" />
+      </div>
+      <div class="group">
+        <label for=""></label><input type="number" name="" id="" />
+      </div>
+    </form>
+  </body>
+</html>
+<!-- emmet means shortform , ! = complete html boilerplate -->
